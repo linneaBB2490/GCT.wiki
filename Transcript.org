@@ -1,0 +1,9 @@
+module load StringTie/1.2.0
+#+BEGIN_EXAMPLE
+stringtie --merge -G /home/linneape/Homo_sapiens.GRCh38.77.gtf -p 4 -o all_merged.gtf gtf_list.txt
+
+stringtie -e -B -p 4 -G ./all_merged.gtf -A gene_abund3.csv -o ballgown/sample3/sample3.gtf /proj/uppstore2017257/delivery01264/INBOX/P10609/01-RNA-Results/markDuplicates/P10609_103Aligned.sortedByCoord.out.markDups.bam
+
+join ballgown_sample1/sample1/t_data.ctab ballgown_sample2/sample2/t_data.ctab | join - ballgown_sample3/sample3/t_data.ctab | join - ballgown_sample4/sample4/t_data.ctab | join - ballgown_sample5/sample5/t_data.ctab | join - ballgown_sample6/sample6/t_data.ctab> output_file.csv
+
+#+END_EXAMPLE
