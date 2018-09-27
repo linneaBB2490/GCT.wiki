@@ -1,0 +1,1 @@
+awk -F '\t' -v OFS=, '!/^#/ {$1=$1;print}' file.gff > file.csv;
